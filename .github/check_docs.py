@@ -10,7 +10,13 @@ HISTORICAL_ALLOWED = {
 }
 CURRENT_ALLOWED = {
     "HANDOFF.md", "branding.md", "ci.md", "design-principles.md",
+    "roadmap.md", "military-sibling-roadmap-status.md",
+    "devices/README.md",
     "devices/drawing-pads.md", "devices/memory.md",
+    "devices/aircraft-carrier.md", "devices/fighter-jet.md", "devices/gundam.md",
+    "devices/hypersonic-bomber.md", "devices/rocket.md", "devices/satellite.md",
+    "devices/sonar.md", "devices/space-station.md", "devices/submarine.md",
+    "devices/subsonic-bomber.md", "devices/supersonic-bomber.md", "devices/warship.md",
 }
 ROOT = Path.cwd().resolve()
 commits = subprocess.check_output(["git", "rev-list", "HEAD"], text=True).splitlines()
@@ -24,7 +30,7 @@ for commit in commits:
 present = {
     p.relative_to(ROOT).as_posix()
     for p in ROOT.rglob("*.md")
-    if ".git" not in p.parts and p.name != "README.md"
+    if ".git" not in p.parts and p.relative_to(ROOT).as_posix() != "README.md"
 }
 if present != CURRENT_ALLOWED:
     raise ValueError(
