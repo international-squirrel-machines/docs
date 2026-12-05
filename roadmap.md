@@ -1,4 +1,4 @@
-> Migrated from private SW `docs/roadmap.md` @ `1e7f6c9` into the handbook (flattened root). Device directories are org repos under [`international-squirrel-machines`](https://github.com/international-squirrel-machines). Issue links remain historical SW references. Weapons boundary: stores-integration only.
+> Device directories are org repos under [`international-squirrel-machines`](https://github.com/international-squirrel-machines). Issue links remain historical SW references. Weapons boundary: stores-integration only.
 
 # International Squirrel Machines — Roadmap
 

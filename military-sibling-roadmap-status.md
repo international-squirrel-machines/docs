@@ -1,4 +1,4 @@
-> Migrated from private SW @ `1e7f6c9`. Device columns refer to org repos. Issue links remain historical SW references.
+> Device columns refer to org repos. Issue links remain historical SW references.
 
 # Military sibling roadmap status (reconcile)
 
