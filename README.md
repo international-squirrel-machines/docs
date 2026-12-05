@@ -1,6 +1,6 @@
 # ISM docs
 
-The migrated set contains consumer handoff and CI notes, branding and design principles, and the drawing-pad and memory notes. [Consumer handoff](docs/HANDOFF.md) · [Hardware CI notes](docs/ci.md). The full roadmap and original issue records stay with the hardware repository.
+The migrated set contains consumer handoff and CI notes, branding and design principles, and the drawing-pad and memory notes. [Consumer handoff](HANDOFF.md) · [Hardware CI notes](ci.md). The full roadmap and original issue records stay with the hardware repository.
 
 Imported from the pinned hardware repository. Historical commits retain source IDs in `Source-commit` trailers.
 
